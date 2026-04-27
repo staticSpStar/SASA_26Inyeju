@@ -12,6 +12,41 @@
   --font-mono: var(--font-geist-mono);
 }
 
+@keyframes bounce-width {
+  0% {
+    width: 35%;
+  }
+  25% {
+    width: 70%;
+  }
+  50% {
+    width: 30%;
+  }
+  75% {
+    width: 65%;
+  }
+  100% {
+    width: var(--final-width);
+  }
+}
+
+@keyframes bounce-width-reverse {
+  0% {
+    width: 65%;
+  }
+  25% {
+    width: 30%;
+  }
+  50% {
+    width: 70%;
+  }
+  75% {
+    width: 35%;
+  }
+  100% {
+    width: var(--final-width);
+  }
+}
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
